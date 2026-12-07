@@ -1,4 +1,4 @@
-# Nastaliq Converter
+# 🌟 Nastaliq Converter
 
 A lightweight Chrome extension that converts Persian text into Nastaliq calligraphy and lets you copy or download it as an image.
 
@@ -6,7 +6,11 @@ A lightweight Chrome extension that converts Persian text into Nastaliq calligra
 
 ## 📥 Download
 
-Download the **nastaliq-converter.zip** file from the Releases section.
+Download the **nastaliq-converter.zip** file directly from this repository:
+
+**https://github.com/unknownweb972/Nastaliq-converter/raw/main/nastaliq-converter.zip**
+
+Or click the **Code** button at the top of this page and choose **Download ZIP**.
 
 ---
 
