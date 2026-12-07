@@ -10,7 +10,6 @@ Download the **nastaliq-converter.zip** file directly from this repository:
 
 **https://github.com/unknownweb972/Nastaliq-converter/raw/main/nastaliq-converter.zip**
 
-Or click the **Code** button at the top of this page and choose **Download ZIP**.
 
 ---
 
